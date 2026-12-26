@@ -2096,7 +2096,6 @@ mod tests {
     #[test]
     fn a_lost_primary_selection_leaves_the_pages_selection() {
         use gtk::glib::translate::ToGlibPtr;
-        use gtk::prelude::*;
         use gtk::{gdk, glib};
 
         if !in_gtk_child("a_lost_primary_selection_leaves_the_pages_selection") {
